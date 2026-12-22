@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory manager",
+    "description": "Manages two levels of context memory in an explicit sidebar panel. Global memory stores user profile facts, preferences, and long-lived project knowledge shared by every session; session memory stores notes scoped to one session. Active entries are injected into the model's runtime context on every step, and the agent can save, search, and delete entries through the memory_save, memory_search, and memory_delete tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}

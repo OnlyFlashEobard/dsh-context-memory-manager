@@ -1,0 +1,89 @@
+{
+  "name": "dsh-memory-manager",
+  "version": "0.4.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "OnlyFlashEobard",
+  "description": "Session-level and global context memory for DeepSeek Harness: a sidebar panel and agent tools to manage durable memory, with injection previews, history, and provenance.",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "memory",
+    "context",
+    "memory-manager"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OnlyFlashEobard/dsh-memory-manager.git"
+  },
+  "homepage": "https://github.com/OnlyFlashEobard/dsh-memory-manager#readme",
+  "bugs": {
+    "url": "https://github.com/OnlyFlashEobard/dsh-memory-manager/issues"
+  },
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./context": "./context.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "context.js",
+    "planner.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs",
+    "scripts",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "catalog": {
+      "category": "tool",
+      "summary": {
+        "en": "Context memory management for DeepSeek Harness: a sidebar page and agent tools for global and session memory, with injection previews, lifecycle history, and provenance.",
+        "zh": "DeepSeek Harness 的上下文记忆管理：通过侧栏页面和 agent 工具管理全局/会话记忆，支持注入预演、暂停恢复、来源与变化时间线。"
+      },
+      "capabilities": [
+        "storageDomain",
+        "tools",
+        "systemPrompt",
+        "sessionQuery",
+        "sessionPersistence"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2",
+    "@deepseek-ai/dsh-typert-protocol": ">=0.2.0-rc.2"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-storage-domain": { "optional": true },
+    "@deepseek-ai/dsh-tools": { "optional": true },
+    "@deepseek-ai/dsh-typert-protocol": { "optional": true }
+  },
+  "scripts": {
+    "check": "node scripts/check-contract.mjs",
+    "test": "node scripts/run-tests.mjs"
+  }
+}

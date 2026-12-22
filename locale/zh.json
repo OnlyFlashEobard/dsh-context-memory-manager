@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "记忆管理",
+    "description": "通过显式的侧边栏面板管理两个层级的上下文记忆。全局记忆保存用户画像、偏好与跨会话的项目知识，所有会话共享；会话记忆只保存某个会话的笔记。启用中的记忆会在每一步作为运行时上下文注入模型请求，agent 也可以通过 memory_save、memory_search、memory_delete 工具保存、检索和删除记忆。",
+    "detail": "docs/DETAIL.md"
+  }
+}

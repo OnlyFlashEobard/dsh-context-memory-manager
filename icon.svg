@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="mm-cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b82c4"/>
+      <stop offset="1" stop-color="#2a6aa3"/>
+    </linearGradient>
+  </defs>
+  <!-- A closed book seen from the front: two covers and a page block, -->
+  <!-- with a bookmark ribbon. Simple, recognizable at sidebar row size. -->
+  <path d="M7 9.5A2.5 2.5 0 0 1 9.5 7H26v22H9.5A2.5 2.5 0 0 1 7 26.5z" fill="url(#mm-cover)"/>
+  <path d="M26 7h1.5A1.5 1.5 0 0 1 29 8.5v19a1.5 1.5 0 0 1-1.5 1.5H26z" fill="#1f4f7a"/>
+  <!-- page block -->
+  <rect x="10" y="10" width="13" height="16" rx="1" fill="#f4efe6"/>
+  <path d="M12.5 14h8M12.5 17h8M12.5 20h5" stroke="#9db7cf" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- bookmark ribbon -->
+  <path d="M19 10v8l-2.5-2-2.5 2v-8z" fill="#e0703f"/>
+</svg>
