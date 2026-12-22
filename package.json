@@ -20,6 +20,9 @@
   "bugs": {
     "url": "https://github.com/OnlyFlashEobard/dsh-context-memory-manager/issues"
   },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
   "icon": "icon.svg",
   "exports": {
     ".": "./index.js",
@@ -73,9 +76,9 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-storage-domain": ">=0.2.0-rc.2",
-    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2",
-    "@deepseek-ai/dsh-typert-protocol": ">=0.2.0-rc.2"
+    "@deepseek-ai/dsh-storage-domain": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": ">=0.3.0-rc.4",
+    "@deepseek-ai/dsh-typert-protocol": ">=0.3.0-rc.4"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-storage-domain": { "optional": true },
