@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Static contract check for dsh-memory-manager.
+ * Static contract check for dsh-context-memory-manager.
  *
  * Catches the failure modes that are invisible until the browser mounts the
  * plugin, plus the ones that only show up when a user opens the panel:

@@ -2,7 +2,7 @@
 
 DeepSeek Harness 的上下文记忆插件：左侧栏的 **记忆管理** 页面管理全局记忆和会话记忆，Agent 通过 `memory_save`、`memory_search`、`memory_delete` 工具读写记忆。启用中的记忆会在每一步作为运行时上下文注入模型请求。
 
-仓库：https://github.com/OnlyFlashEobard/dsh-memory-manager
+仓库：https://github.com/OnlyFlashEobard/dsh-context-memory-manager
 
 ## 功能
 
@@ -22,7 +22,7 @@ DeepSeek Harness 的上下文记忆插件：左侧栏的 **记忆管理** 页面
 在 DSH 插件商店搜索 **Memory manager / 记忆管理** 并安装（商店从 GitHub 仓库每日构建），或在支持插件安装的 DSH 中执行：
 
 ```sh
-dsh plugin add https://github.com/OnlyFlashEobard/dsh-memory-manager
+dsh plugin add https://github.com/OnlyFlashEobard/dsh-context-memory-manager
 ```
 
 安装后重启/重新加载 profile，左侧栏出现 **记忆管理**。

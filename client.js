@@ -1,5 +1,5 @@
 /**
- * dsh-memory-manager — browser half.
+ * dsh-context-memory-manager — browser half.
  *
  * Mounts the `memory` Remote namespace from hand-written strict descriptors
  * (the Host methods are plain `@Remote` markers served in SRC mode), then
@@ -11,7 +11,7 @@
  * through `ctx.locale` (the `t` prop injected by `locale: NS`).
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-memory-manager',
+  id: 'dsh-context-memory-manager',
   factory(require) {
     'use strict'
     var React = require('react')
@@ -24,7 +24,7 @@ window.__ModuleLoader__.load({
 
     var NS = 'memory'
     var PANEL_ID = 'memory'
-    var PKG = 'dsh-memory-manager'
+    var PKG = 'dsh-context-memory-manager'
 
     // ---------------------------------------------------------------------
     // Hand-written strict descriptors for the Host's SRC-mode `@Remote`

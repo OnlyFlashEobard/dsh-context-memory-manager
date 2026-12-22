@@ -1,5 +1,5 @@
 /**
- * Host service of dsh-memory-manager: the `memory` Cordis service.
+ * Host service of dsh-context-memory-manager: the `memory` Cordis service.
  *
  * Owns the durable `memory` storage domain, the `memory` Remote namespace the
  * browser panel calls (plain `@Remote` markers, served by the Gateway in SRC

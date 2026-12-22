@@ -1,5 +1,5 @@
 {
-  "name": "dsh-memory-manager",
+  "name": "dsh-context-memory-manager",
   "version": "0.4.0",
   "type": "module",
   "license": "MIT",
@@ -14,11 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OnlyFlashEobard/dsh-memory-manager.git"
+    "url": "git+https://github.com/OnlyFlashEobard/dsh-context-memory-manager.git"
   },
-  "homepage": "https://github.com/OnlyFlashEobard/dsh-memory-manager#readme",
+  "homepage": "https://github.com/OnlyFlashEobard/dsh-context-memory-manager#readme",
   "bugs": {
-    "url": "https://github.com/OnlyFlashEobard/dsh-memory-manager/issues"
+    "url": "https://github.com/OnlyFlashEobard/dsh-context-memory-manager/issues"
   },
   "icon": "icon.svg",
   "exports": {

@@ -1,4 +1,4 @@
-# Bundle patch layer for dsh-memory-manager.
+# Bundle patch layer for dsh-context-memory-manager.
 #
 # Two rows share one package: the `memory` service (storage domain + Remote
 # namespace, default class export at ".") and the model-facing wiring
@@ -6,6 +6,6 @@
 # which activates only after the service is ready.
 - insert:
     - id: memory-manager-service
-      name: 'dsh-memory-manager'
+      name: 'dsh-context-memory-manager'
     - id: memory-manager-context
-      name: 'dsh-memory-manager/context'
+      name: 'dsh-context-memory-manager/context'

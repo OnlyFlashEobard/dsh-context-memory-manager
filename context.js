@@ -1,5 +1,5 @@
 /**
- * Model-facing wiring of dsh-memory-manager: the prompt section that
+ * Model-facing wiring of dsh-context-memory-manager: the prompt section that
  * explains the memory tools, the three tools themselves, and the per-agent
  * runtime context that renders active memory at every model step.
  *
